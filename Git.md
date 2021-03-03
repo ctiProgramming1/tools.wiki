@@ -98,7 +98,7 @@ git pull
 
 <div dir="rtl">
 
-## توثيق جهازك في الـGitHUb لكي يتم التعرف عليك تلقائياً
+## توثيق جهازك في الـGitHub لكي يتم التعرف عليك تلقائياً
 
 
 الشرح موجود في [هذا الرابط](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
