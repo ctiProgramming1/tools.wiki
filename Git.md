@@ -78,7 +78,7 @@ cd project
 </div>
 
 ```
-`git config --global user.email "your_email"`
+git config --global user.email "your_email"
 ```
 
 <div dir="rtl">
