@@ -4,15 +4,28 @@
 
 1. اضافة الملفات التي تم التعديل عليها: 
 </div>
-`git add[file]`
 
-ملاحظة: تستطيع اضافة مجموعة من الملفات بإستخدام * كالتالي:
+`git add file`
+
+<div dir="rtl">
+
+2. اعتماد هذه التعديلات: </div>
+
+`git commit -m "your message"`
+
+<div dir="rtl">
+
+3. ارسال التعديلات الى GitHub: </div>
+ 
+`git push`
+
+<div dir="rtl">
+
+ملاحظة: تستطيع اضافة مجموعة من الملفات بإستخدام * كالتالي:</div>
 
 `git add *`
 
-2. Commit changes: `git commit -m "your message"`
-3. Send changes to gitHub: `git push`
-
+<div dir="rtl">
 
 ## العمل مع الزملاء
 
