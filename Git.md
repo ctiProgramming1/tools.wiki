@@ -18,7 +18,7 @@ git status
 </div>
 
 ```
-git add file
+git add filename
 ```
 
 <div dir="rtl">
