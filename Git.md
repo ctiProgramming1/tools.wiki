@@ -106,3 +106,12 @@ git pull
 
 </div>
 
+<div dir="rtl">
+
+## شرح طريقة استخدام GitHub
+
+
+الشرح موجود في [هذا الرابط](https://eu-lti.bbcollab.com/collab/ui/session/playback/load/65ba7c022c764786803f1162d1262350)
+
+
+</div>
